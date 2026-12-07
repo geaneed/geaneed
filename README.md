@@ -1,4 +1,6 @@
-## Hi there 👋
+### Sobre mí
+
+Soy estudiante de Ingeniería de Sistemas de Información en la **UPC** (Lima, Perú), interesada en desarrollo de software, bases de datos y cloud computing. Actualmente estoy buscando oportunidades de **prácticas pre-profesionales** donde pueda seguir aprendiendo, aportar soluciones y construir proyectos reales.
 
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=ezgeann@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/geanellacervantesconde)
