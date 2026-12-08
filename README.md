@@ -18,18 +18,10 @@ Soy estudiante de **6.° ciclo de Ingeniería de Sistemas de Información** en l
 
 ### GitHub Profile Stats
 
-![geaneed's GitHub Stats](https://readme-stats-github.pages.dev/api?username=geaneed&theme=dark)
-
-![Top Languages](https://readme-stats-github.pages.dev/api/top-langs?username=geaneed&theme=dark)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=geaneed&theme=radial&background=00000000&ring=a855f7&fire=c084fc&currStreakNum=e9d5ff&currStreakLabel=c084fc&sideNums=e9d5ff&sideLabels=c084fc&dates=a855f7&border=9333ea&border_radius=12)](https://github.com/geaneed)
-
-
-### En qué estoy enfocada ahora
-
-- **Desarrollo y bases de datos:** Consolidando proyectos en C#, SQL y desarrollo web.
-- **Cloud y buenas prácticas:** Aplicando fundamentos de nube, control de versiones con Git y documentación clara en cada repositorio (`README.md`, estructura limpia y explicación de qué resuelve cada proyecto).
-- **Portafolio en crecimiento:** Seleccionando y ordenando mis mejores trabajos académicos y prácticos para fijarlos en el perfil.
+<div align="center">
+  <img src="https://readme-stats-github.pages.dev/api?username=geaneed&theme=dark" width="48%" alt="geaneed's GitHub Stats" />
+  <img src="https://readme-stats-github.pages.dev/api/top-langs?username=geaneed&theme=dark" width="48%" alt="Top Languages" />
+</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/geaneed/geaneed/output/github-contribution-grid-snake-dark.svg">
