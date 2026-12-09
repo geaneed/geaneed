@@ -4,7 +4,7 @@
 
 ### Sobre mí
 
-Soy estudiante de **6.° ciclo de Ingeniería de Sistemas de Información** en la **UPC** (Lima, Perú), interesada en desarrollo de software, bases de datos y arquitectura cloud. Actualmente busco oportunidades de **prácticas pre-profesionales** donde pueda aportar, aprender en entornos reales y documentar proyectos que reflejen mi crecimiento técnico.
+Soy estudiante de **6.° ciclo de Ingeniería de Sistemas de Información** en la **UPC** (Lima, Perú), interesada en desarrollo de software, bases de datos y arquitectura cloud. 
 
 ### Stack y herramientas
 
